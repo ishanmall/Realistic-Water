@@ -170,20 +170,6 @@ details b {
 </style>
 </head>
 <body>
-<details id="help">
-<summary></summary>
-<p><b>Controls:</b> Tap/drag water: circular ripples, wake &amp; decaying bioluminescence. Drag sky / right-drag / Shift-drag: look. Wheel: altitude (0.8 m to 60 m). Space: pause.</p>
-<p><b>3-Cascade GPU Stockham FFT (Tessendorf + Horvath):</b> JONSWAP + Donelan-Banner sech&sup2;(&beta;&theta;) + Swell cos&sup2;s(&theta;/2), L = 250 / 37 / 7.3 m</p>
-<p><b>Finite-Depth Capillary-Gravity &amp; Doppler:</b> &omega;&sup2; = (gk + (&sigma;/&rho;)k&sup3;) tanh(kh), &omega;&plusmn; = &omega; &plusmn; k&middot;Uc</p>
-<p><b>Exact Cofactor Normal &amp; Jacobian Foam:</b> J = (1+Dxx)(1+Dzz) &minus; Dxz&sup2;, LEAN mip moments &sigma;&sup2; = &lt;s&sup2;&gt; &minus; &lt;s&gt;&sup2;</p>
-<p><b>Dispersive Capillary PDE &amp; Super-Gaussian Wake:</b> &part;&sup2;h/&part;t&sup2; = c&sup2;&nabla;&sup2;h &minus; (&sigma;/&rho;)&nabla;&sup4;h &minus; &gamma;(&nu;)&part;h/&part;t</p>
-<p><b>Chromatic RGB GPU Caustics:</b> I(&lambda;) = (Asrc / Arecv) &middot; T(&theta;, n(&lambda;)), mipmapped defocus blur</p>
-<p><b>Two-Lobe HG Volumetric Medium:</b> p(&mu;) = 0.85 HG(0.9) + 0.15 HG(0.2), L = Lbed e&minus;&sigma;t d + &int;&sigma;s p E dt</p>
-<p><b>Solar &amp; Lunar Atmospheric Optics:</b> Eddington-Milne limb darkening I(&mu;) = I&sub0;(1 &minus; u&sub1;(1&minus;&mu;) &minus; u&sub2;(1&minus;&mu;)&sup2;), Saemundsson flattening fflat = 1 + dR/dh, Lommel-Seeliger moon</p>
-<p><b>Exact Fresnel &amp; Microfacet Glint:</b> Rs, Rp(n(S,T)), f = DBeckmann(m) &middot; F &middot; G2Smith / (4 n&middot;v)</p>
-<p><b>Seawater Chemistry &amp; Bio-Optics:</b> EOS-80 &rho;(S,T), Nayar &sigma;(S,T), Quan-Fry n(S,T), Morel-Maritorena Chl-a, dB/dt = Vmax &tau;&sup2;/(Km&sup2;+&tau;&sup2;) &minus; kd B</p>
-<p><b>Post-Processing &amp; Acoustics:</b> 13-tap Dual-Filter Bloom, Rec.2020 AgX, Minnaert bubble fM = (1/2&pi;R)&radic;(3&gamma;P&sub0;/&rho;), Thunder &Delta;t = d / 343 m/s</p>
-</details>
 <canvas id="c"></canvas>
 <div id="ui">
 <button data-h="8.5">Morning</button>
